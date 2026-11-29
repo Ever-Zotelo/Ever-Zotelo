@@ -68,6 +68,8 @@ I'm continuously improving my programming skills through personal projects, coll
 
 - **[Java-Exercise — Bank Account & Custom Exceptions](https://github.com/Ever-Zotelo/Java-Exercise)**  
   *Java · OOP · Exception Handling* — Models a bank account (`Cuenta`) with a custom checked exception (`SaldoInsuficienteException`) to prevent negative balances and handle invalid console input safely.
+- **[ALUCARD — Android Game (WIP)](https://github.com/Ever-Zotelo/alucard-android)**  
+  *Kotlin · Android Studio · SQLite* — Work-in-progress Android game featuring authentication flows, character selection, lobby/room screens, game settings, and local SQLite persistence.
 
 ## Education
 
